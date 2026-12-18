@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "nama": "Stasiun Perakitan A",
+    "tipe": "Overload",
+    "soal": "Jika Cycle Time stasiun A adalah 12 detik, berapakah output maksimal per jam (3600 detik)?",
+    "opsi": ["250 unit", "300 unit", "360 unit", "400 unit"],
+    "kunci": 1
+  },
+  {
+    "id": 2,
+    "nama": "Mesin CNC-04",
+    "tipe": "Downtime",
+    "soal": "Dalam rumus OEE (Overall Equipment Effectiveness), 3 komponen utamanya adalah:",
+    "opsi": ["Speed, Cost, Quality", "Availability, Performance, Quality", "Input, Process, Output", "Lead Time, Takt Time, Cycle Time"],
+    "kunci": 1
+  },
+  {
+    "id": 3,
+    "nama": "Area Quality Control",
+    "tipe": "Defect",
+    "soal": "Alat Seven Tools yang digunakan untuk mengurutkan penyebab masalah dari yang terbesar ke terkecil (aturan 80/20) adalah:",
+    "opsi": ["Scatter Diagram", "Control Chart", "Pareto Chart", "Check Sheet"],
+    "kunci": 2
+  },
+  {
+    "id": 4,
+    "nama": "Gudang WIP",
+    "tipe": "Delay",
+    "soal": "Dalam konsep Lean Manufacturing, istilah untuk pemborosan akibat 'menunggu' material atau mesin disebut:",
+    "opsi": ["Overproduction", "Waiting", "Motion", "Inventory"],
+    "kunci": 1
+  },
+  {
+    "id": 5,
+    "nama": "Line Balancing Final",
+    "tipe": "Overload",
+    "soal": "Waktu kerja tersedia 480 menit/hari dan target produksi 240 unit/hari. Berapakah Takt Time-nya?",
+    "opsi": ["0.5 menit/unit", "1 menit/unit", "2 menit/unit", "4 menit/unit"],
+    "kunci": 2
+  },
+  {
+    "id": 6,
+    "nama": "Inspeksi Packing",
+    "tipe": "Defect",
+    "soal": "Metode 5S yang berarti 'Ringkas' (memilah barang yang perlu dan tidak perlu) adalah:",
+    "opsi": ["Seiton", "Seiso", "Seiri", "Shitsuke"],
+    "kunci": 2
+  }
+] 

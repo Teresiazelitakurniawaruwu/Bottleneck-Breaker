@@ -1,0 +1,47 @@
+<div class="grid-2">
+  <section class="card">
+    <h2>🎮 Masuk / Buat Operator</h2>
+    <p class="muted">Masukkan nama operator untuk mulai melawan boss Bottleneck.</p>
+    <form action="/operator" method="POST" class="form-stack">
+      <label>Nama Operator
+        <input type="text" name="nama" placeholder="Misal: Suki" required>
+      </label>
+      <label>Kelas
+        <select name="kelas">
+          <option value="A">A</option>
+          <option value="B">B</option>
+          <option value="C">C</option>
+          <option value="D">D</option>
+        </select>
+      </label>
+      <button type="submit" class="btn-primary">🚀 GABUNG ARENA</button>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>📋 Daftar Operator (CRUD)</h2>
+    <div class="player-list">
+      <% if (players.length === 0) { %>
+        <p class="muted">Belum ada operator terdaftar.</p>
+      <% } %>
+      <% players.forEach(p => { %>
+        <div class="player-row">
+          <div>
+            <strong><%= p.nama %></strong> <span class="tag"><%= p.divisi %></span>
+            <small class="muted">Total Shift: <%= p.Shifts ? p.Shifts.length : 0 %></small>
+          </div>
+          <div class="row-actions">
+            <a href="/duel/<%= p.id %>" class="btn-sm btn-green">Main</a>
+            <form action="/operator/<%= p.id %>/ubah" method="POST" style="display:inline;">
+              <input type="text" name="nama" placeholder="Nama baru" class="input-xs" required>
+              <button type="submit" class="btn-sm">Ubah</button>
+            </form>
+            <form action="/operator/<%= p.id %>/hapus" method="POST" style="display:inline;">
+              <button type="submit" class="btn-sm btn-red">Hapus</button>
+            </form>
+          </div>
+        </div>
+      <% }) %>
+    </div>
+  </section>
+</div>

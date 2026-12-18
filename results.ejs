@@ -1,0 +1,36 @@
+<div class="grid-2">
+  <section class="card center">
+    <div class="badge"><%= shift.status %></div>
+    <h1>SKOR AKHIR: <span class="highlight"><%= shift.skor %></span></h1>
+    <p>Operator: <b><%= shift.Player ? shift.Player.nama : 'Anonim' %></b></p>
+    <p>Jawaban Benar: <b><%= shift.benar %> / <%= shift.total %></b></p>
+    <div class="hero-actions" style="margin-top:20px;">
+      <a href="/duel/<%= shift.Player ? shift.Player.id : 1 %>" class="btn-primary">🔄 DUEL LAGI</a>
+      <a href="/operator" class="btn-sm">Kembali ke Operator</a>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>🏆 Leaderboard Top 10</h2>
+    <table class="table">
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Operator</th>
+          <th>Skor</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% top.forEach((s, i) => { %>
+          <tr>
+            <td><%= i + 1 %></td>
+            <td><%= s.Player ? s.Player.nama : 'Anonim' %></td>
+            <td><strong><%= s.skor %></strong></td>
+            <td><span class="tag"><%= s.status %></span></td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </section>
+</div>
